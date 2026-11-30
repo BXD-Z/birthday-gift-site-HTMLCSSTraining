@@ -1,0 +1,126 @@
+/*64,65,66,67,68,69*/
+body
+{
+  font-family: Happy Monkey, sans-serif;
+  color : #ffffff;
+  background: linear-gradient(lightskyblue, #EFB0C9);
+}
+#header
+{
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  #pic
+  {
+    border: 6px solid #EFB0C9;
+    border-radius: 500px;
+    width: 200px;
+  }
+  .title
+  {
+    font-size: 50px;
+  }
+  .title , h2 , h4
+  {
+    text-shadow: 0 0 2px #000000;
+  }
+  #bd_age , #bd_date
+  {
+    background: #EFB0C9;
+    text-shadow: 0 0 2px #000000;
+    border-radius: 10px;
+  }
+  #bd_age
+  {
+    padding: 6px 12px;
+    font-size: 24pt;
+    margin: 20px 0 5px 0  ;
+  }
+  #bd_date
+  {
+    padding: 6px 12px;
+    font-size: 16pt;
+    margin-top: 5px ;
+  }
+}
+.gift_title
+{
+  text-shadow: 0 0 2px #000000 ;
+  margin-bottom: 15px;
+}
+.gift-img
+{
+  background: url("images/gift-cover.jpg");
+  max-width: 100%;
+  height: 400px; /*height is how tall it is. Set both to 400px and your gift box is square.*/
+  width: 400px;
+  background-size: cover; /*makes it fill the box.*/
+  border: 5px solid #ffffff;
+  border-radius: 10px;
+}
+.gift_section
+{
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#gift_section1
+{
+  .open_gift_instruction
+  {
+    text-shadow: 0 0 2px #000000 ;
+    margin-top: 5px;
+    font-size: 16pt;
+    font-weight: bold;
+  }
+  #gift-img1:hover
+  {
+    background-image: url("images/Happy Skeleton GIF.gif");
+  }
+}
+#gift_section2
+{
+  #gift-img2:hover
+  {
+    background-image: url("images/hot.gif");
+  }
+}
+#gift_section3
+{
+  #gift-img3:hover
+  {
+    background-image: url("images/Pray Warner Brothers GIF by Tom & Jerry.gif");
+  }
+}
+#gift_section4
+{
+  #gift-img4:hover
+  {
+    background-image: url("images/Lionel Messi Football GIF by FC Barcelona.gif");
+  }
+}
+#gift_section5
+{
+  #gift-img5
+  {
+    height: 200px; /*the ID is more specific than .gift-img, so 200px wins over 400px.*/
+  }
+  #gift-img5:hover
+  {
+    background-image: url("images/cheers.gif");
+  }
+}
+#ending
+{
+  text-align: center;
+  margin-top: 50px;
+  text-shadow: 0 0 2px #000000 ;
+  font-style: italic;
+  #link
+  {
+    color: white;
+    background: #EFB0C9 ;
+  }
+}
